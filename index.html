@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Babel Works — виджеты, скрипты, ИИ-выжимки</title>
+<meta name="description" content="Виджеты и лица для omalauncher/Omarchy, простые скрипты-автоматизации и текстовые ИИ-выжимки. Заказ без звонков и переписок.">
+<style>
+  :root { color-scheme: dark; --bg:#0a0f14; --card:#111a22; --line:#1f2d3a; --fg:#e8f1f5; --mut:#93a8b6; --acc:#6fd3c7; --gold:#e2b45c; }
+  * { box-sizing: border-box; }
+  body { margin:0; background: radial-gradient(1200px 600px at 20% -10%, #12242c 0%, var(--bg) 55%); color: var(--fg); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 920px; margin: 0 auto; padding: 48px 20px 72px; }
+  h1 { font-size: clamp(28px, 5vw, 44px); margin: 0 0 8px; letter-spacing: -0.5px; }
+  h1 span { color: var(--acc); }
+  .lead { color: var(--mut); font-size: 18px; margin: 0 0 32px; max-width: 700px; }
+  .grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin: 24px 0 36px; }
+  .card { background: linear-gradient(180deg, rgba(255,255,255,.025), transparent), var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+  .card h3 { margin: 0 0 6px; font-size: 17px; color: var(--gold); }
+  .card p { margin: 0 0 10px; color: var(--mut); font-size: 14.5px; }
+  .card a { color: var(--acc); text-decoration: none; font-size: 14px; }
+  .card a:hover { text-decoration: underline; }
+  h2 { margin: 36px 0 12px; font-size: 22px; }
+  .cta { display: inline-block; background: var(--acc); color: #06221f; font-weight: 700; padding: 12px 18px; border-radius: 10px; text-decoration: none; margin-top: 8px; }
+  ul { color: var(--mut); padding-left: 20px; }
+  li { margin: 6px 0; }
+  code { background: #0d161d; border: 1px solid var(--line); padding: 2px 6px; border-radius: 6px; color: #cfe7e2; font-size: 14px; }
+  footer { margin-top: 44px; color: #667b88; font-size: 13px; border-top: 1px solid var(--line); padding-top: 16px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Babel <span>Works</span></h1>
+  <p class="lead">Небольшая мастерская полезных мелочей для телефона и Linux: виджеты для omalauncher/Omarchy, простые скрипты и текстовые ИИ-выжимки. Без звонков, созвонов и личных переписок — только задача и результат.</p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Пауза 4-7-8</h3>
+      <p>Виджет дыхания для omalauncher/Omarchy: анимированный круг, счётчик циклов, спокойный тёмный дизайн.</p>
+      <a href="widgets/breathe-478.owl">Открыть widgets/breathe-478.owl →</a>
+    </div>
+    <div class="card">
+      <h3>backup-rotate.sh</h3>
+      <p>Резервные копии папки в tar.gz с ротацией последних N копий и правами 600. Только bash и tar.</p>
+      <a href="scripts/backup-rotate.sh">Открыть scripts/backup-rotate.sh →</a>
+    </div>
+    <div class="card">
+      <h3>ИИ-выжимка</h3>
+      <p>Ссылка, видео или текст → короткая выжимка на русском: суть, польза, теги. Пример формата.</p>
+      <a href="examples/ai-brief-example.md">Открыть examples/ai-brief-example.md →</a>
+    </div>
+  </div>
+
+  <h2>Услуги</h2>
+  <ul>
+    <li><strong>Виджет или лицо для omalauncher/Omarchy</strong> — от 1000 ₽: идея → готовый <code>.owl</code> с проверкой <code>owl-check</code> и превью.</li>
+    <li><strong>Скрипт-автоматизация</strong> — от 1500 ₽: бэкапы, напоминания, разбор файлов, небольшие CLI-утилиты.</li>
+    <li><strong>ИИ-выжимка или транскрипция</strong> — от 300 ₽: статья, видео или аудио → текст или краткая выжимка.</li>
+  </ul>
+  <p class="lead">Цены ориентировочные и зависят от задачи. Первый небольшой заказ можно обсудить без предоплаты.</p>
+
+  <h2>Как заказать</h2>
+  <p>Опишите задачу в 2–3 предложениях в Issue репозитория — ответ и результат придут туда же текстом. Личные встречи и звонки не нужны.</p>
+  <a class="cta" href="https://github.com/rafaelsimakin-hue/babel-works/issues/new">Открыть задачу в GitHub Issues</a>
+
+  <footer>Babel Works · код и виджеты под MIT, если в файле не указано иное · без персональных данных</footer>
+</main>
+</body>
+</html>

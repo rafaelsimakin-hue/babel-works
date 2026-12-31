@@ -7,7 +7,7 @@ widget "пауза 4-7-8" {
     description: "Спокойная пауза 4-7-8: анимированный круг, счётчик циклов, дыхание без спешки — для omalauncher и Omarchy"
     version: "1.0"
     license: "MIT"
-    category: "health"
+    category: "home"
   }
 
   state startedAt = 0 persist
